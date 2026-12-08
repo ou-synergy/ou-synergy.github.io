@@ -37,6 +37,11 @@ const dates = [
     <DeadlineTitle name={item.name} link={item.link} core={item.core} tags={item.tags} />
     {item.full && <p class="mt-1 text-[16px] leading-snug text-secondary">{item.full}</p>}
     {details && <p class="mt-1 text-[15px] leading-snug text-tertiary">{details}</p>}
+    {
+      item.acceptance && (
+        <p class="mt-1 text-[15px] leading-snug text-secondary">Acceptance rate: {item.acceptance}</p>
+      )
+    }
     {item.note && <p class="mt-1 text-[15px] leading-snug text-tertiary">{item.note}</p>}
   </div>
 

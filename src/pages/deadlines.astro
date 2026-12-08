@@ -88,6 +88,7 @@ const filterGroups = [
       Paper deadlines for the venues we submit to in software engineering, information systems,
       HCI, AI, computing education, and health. Times are Anywhere on Earth (UTC-12) unless marked
       otherwise. Check the conference's call for papers before you plan around a date.
+      Acceptance rates are for the main research track in the latest year with published numbers.
     </p>
   </section>
 
@@ -174,6 +175,11 @@ const filterGroups = [
                   />
                   {item.full && <p class="mt-1 text-[16px] leading-snug text-secondary">{item.full}</p>}
                   {details && <p class="mt-1 text-[15px] leading-snug text-tertiary">{details}</p>}
+                  {item.acceptance && (
+                    <p class="mt-1 text-[15px] leading-snug text-secondary">
+                      Acceptance rate: {item.acceptance}
+                    </p>
+                  )}
                   {item.note && <p class="mt-1 text-[15px] leading-snug text-tertiary">{item.note}</p>}
                 </div>
                 <p class="text-[15px] leading-snug text-tertiary sm:col-start-2 lg:col-start-auto lg:text-right">

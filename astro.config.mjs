@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import tailwind from "@astrojs/tailwind";
+import lockPage from "./integrations/lock-page.mjs";
 
 // Deployment configuration.
 //
@@ -21,6 +22,13 @@ export default defineConfig({
     // applyBaseStyles: false — we own the @tailwind directives in
     // src/styles/global.css so we can add custom @layer base/components rules.
     tailwind({ applyBaseStyles: false }),
+    // /deadlines is for lab members. The password is the DEADLINES_PASSWORD
+    // repository secret; see integrations/lock-page.mjs.
+    lockPage({
+      page: "deadlines",
+      passwordVar: "DEADLINES_PASSWORD",
+      salt: "ou-synergy.github.io/deadlines",
+    }),
   ],
   vite: {
     server: {

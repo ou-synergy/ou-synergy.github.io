@@ -21,6 +21,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Password for the /deadlines page. Set it under Settings > Secrets and
+      # variables > Actions. The build stops if it is missing.
+      DEADLINES_PASSWORD: ${{ secrets.DEADLINES_PASSWORD }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

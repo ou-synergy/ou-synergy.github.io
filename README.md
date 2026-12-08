@@ -139,6 +139,13 @@ area filter on the page comes from
 the `tags`, so keep their spelling consistent, and the rank filter comes from `core`. The field
 guide at the top of the file lists every option.
 
+`acceptance` is the main research track's acceptance rate in the latest year with published
+numbers. Write the rate first, then the year and counts in brackets, as in
+`acceptance: 22% (2026, 210 of 950)`. The build stops if it does not start with a rate.
+
+The page is for lab members and needs a password; see
+[Password for the deadlines page](#password-for-the-deadlines-page).
+
 The page sorts the list, counts down in the reader's browser, and moves a conference to
 "Passed" once its paper deadline is over, so the page stays current between deploys. When
 a conference opens its next call, edit its block for the new year. A misspelled field name
@@ -202,6 +209,7 @@ src/
   styles/        tokens.css (color variables + dark theme), global.css (@tailwind layers)
   utils/         queries.ts (cross-linking), url.ts (base-path helper), deadlines.ts (date parsing)
 public/          favicon.svg, papers/, people/ (static assets)
+integrations/    lock-page.mjs: encrypts /deadlines after each build (password lock)
 tailwind.config.mjs   Tailwind theme: colors mapped to the CSS variables, fonts, widths
 ```
 
@@ -247,6 +255,25 @@ deployment → Source** to **GitHub Actions**. The site publishes to
 
 The `base` and `site` values in [`astro.config.mjs`](astro.config.mjs) assume that project
 URL. If your GitHub org/user or repo name differs, update them to match.
+
+### Password for the deadlines page
+
+After each build, [`integrations/lock-page.mjs`](integrations/lock-page.mjs) encrypts
+`/deadlines` with the password in the `DEADLINES_PASSWORD` environment variable. Visitors see
+the page title and a password box. The page opens in the browser once the right password is
+entered, and that device remembers it.
+
+- **Set or change the password:** in the repo, go to **Settings > Secrets and variables >
+  Actions** and add or edit the repository secret `DEADLINES_PASSWORD`. Then re-run the deploy
+  (Actions tab > Deploy to GitHub Pages > Run workflow). A deploy without the secret stops
+  with an error instead of publishing the page unlocked. After a change, readers are asked
+  for the new password.
+- **Pick a long password**, such as four or five random words. The encrypted page is public,
+  so anyone can try passwords against it on their own computer.
+- **Locally**, `npm run dev` and a plain `npm run build` leave the page open. To try the
+  lock, run `DEADLINES_PASSWORD='your password' npm run build && npm run preview`.
+- The lock hides the page, not the data. This repo is public, so
+  `src/content/deadlines/conferences.yaml` can be read on GitHub.
 
 ### Cloudflare Pages (alternative)
 

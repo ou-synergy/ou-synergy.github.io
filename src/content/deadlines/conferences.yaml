@@ -14,6 +14,9 @@
 #              page come from these, so use the same spelling each time.
 #   core       CORE conference rank: A*, A, B, C, Australasian, National, or
 #              Unranked. Ranks are listed at portal.core.edu.au/conf-ranks.
+#   acceptance Acceptance rate of the main research track in the latest year
+#              with published numbers, then the year and counts in brackets:
+#              22% (2026, 210 of 950). It must start with the rate.
 #   abstract   Abstract or registration deadline, if the venue has one.
 #   deadline   Full paper deadline. Leave it out while the date is unknown.
 #              Write "deadline: rolling" for venues that take papers any time.
@@ -36,7 +39,8 @@
 # Put text in quotes if it contains a colon followed by a space.
 #
 # Dates below were copied from each conference's own call for papers in
-# November 2026. Calls change, so check the link before you plan around one.
+# November and December 2026. Calls change, so check the link before you plan
+# around one.
 # Ranks are from ICORE2026, the CORE edition current in November 2026. In
 # 2020 CORE dropped the information systems conferences and Hypertext as not
 # primarily computing, so those carry their CORE2018 rank and say so in their
@@ -49,6 +53,7 @@
   full: International Conference on Software Engineering
   tags: [SE]
   core: A*
+  acceptance: 22% (2026, 321 of 1,469)
   abstract: 2027-06-24
   deadline: 2027-07-01
   where: Waikoloa, Hawaii, USA
@@ -60,6 +65,7 @@
   full: ACM International Conference on the Foundations of Software Engineering
   tags: [SE]
   core: A*
+  acceptance: 26% (2026, 211 of 799)
   last_year: 2026-10-02
   where: Milan, Italy
   link: https://www.esec-fse.org/upcoming_events
@@ -68,6 +74,7 @@
   full: IEEE/ACM International Conference on Automated Software Engineering
   tags: [SE]
   core: A*
+  acceptance: 21% (2025, 247 of 1,190)
   deadline: 2027-03-10
   where: El Paso, Texas, USA
   when: October 24-28, 2027
@@ -78,6 +85,7 @@
   full: IEEE International Requirements Engineering Conference
   tags: [SE]
   core: A
+  acceptance: 24% (2026, 24 of 100)
   abstract: 2027-02-22
   deadline: 2027-03-01
   where: Milan, Italy
@@ -88,6 +96,7 @@
   full: International Conference on Mining Software Repositories
   tags: [SE]
   core: A
+  acceptance: 29% (2025, 47 of 161)
   last_year: 2026-10-23
   link: https://2027.msrconf.org/track/msr-2027-technical-papers
   note: Link is last year's call.
@@ -96,6 +105,7 @@
   full: International Symposium on Empirical Software Engineering and Measurement
   tags: [SE]
   core: A
+  acceptance: 19% (2025, 28 of 145)
   last_year: 2026-05-18
   link: https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---technical-track
   note: Link is last year's call.
@@ -104,6 +114,7 @@
   full: International Conference on Evaluation and Assessment in Software Engineering
   tags: [SE]
   core: A
+  acceptance: 26% (2026, 63 of 241)
   abstract: 2027-01-15
   deadline: 2027-01-22
   where: Hanoi, Vietnam
@@ -114,6 +125,7 @@
   full: IEEE International Conference on Software Maintenance and Evolution
   tags: [SE]
   core: A
+  acceptance: 24% (2025, 45 of 188)
   abstract: 2027-02-19
   deadline: 2027-02-26
   where: Toronto, Canada
@@ -124,6 +136,7 @@
   full: ACM SIGSOFT International Symposium on Software Testing and Analysis
   tags: [SE]
   core: A
+  acceptance: 24% (2026, 210 of 888)
   abstract: 2027-01-08
   deadline: 2027-01-11
   where: Singapore
@@ -134,6 +147,7 @@
   full: IEEE International Conference on Software Testing, Verification and Validation
   tags: [SE]
   core: A
+  acceptance: 29% (2026, 44 of 151)
   last_year: 2026-11-02
   link: https://conf.researchr.org/track/icst-2027/icst-2027-research-papers
   note: Link is last year's call.
@@ -142,6 +156,7 @@
   full: IEEE International Symposium on Software Reliability Engineering
   tags: [SE]
   core: A
+  acceptance: 28% (2025, 47 of 170)
   abstract: 2027-04-09
   deadline: 2027-04-16
   where: Macao, China
@@ -152,6 +167,7 @@
   full: IEEE International Conference on Software Analysis, Evolution and Reengineering
   tags: [SE]
   core: A
+  acceptance: 18% (2026, 47 of 265)
   last_year: 2026-09-25
   link: https://conf.researchr.org/track/saner-2027/saner-2027-papers
   note: Link is last year's call.
@@ -160,6 +176,7 @@
   full: IEEE/ACM International Conference on Program Comprehension
   tags: [SE]
   core: A
+  acceptance: 41% (2025, 38 of 92)
   last_year: 2026-11-05
   link: https://conf.researchr.org/track/icpc-2027/icpc-2027-research-track
   note: Link is last year's call.
@@ -168,6 +185,7 @@
   full: ACM/IEEE International Conference on Model Driven Engineering Languages and Systems
   tags: [SE]
   core: A
+  acceptance: 25% (2025, 20 of 80)
   abstract: 2027-03-12
   deadline: 2027-03-19
   where: Budapest, Hungary
@@ -186,6 +204,7 @@
   full: International Conference on Software Engineering for Adaptive and Self-Managing Systems
   tags: [SE]
   core: A
+  acceptance: 26% (2025, 17 of 66)
   last_year: 2026-10-23
   link: https://conf.researchr.org/track/seams-2027/seams-2027-research-track
   note: Link is last year's call.
@@ -194,6 +213,7 @@
   full: International Conference on Service-Oriented Computing
   tags: [SE]
   core: A
+  acceptance: 19% (2025, 42 of 219)
   last_year: 2026-07-12
   link: https://icsoc2026.it.p.lodz.pl/call-research-papers.html
   note: Link is last year's call. Last year's deadline was extended to July 19.
@@ -224,6 +244,7 @@
   full: ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications
   tags: [PL, SE]
   core: A
+  acceptance: 39% (2024, 148 of 384)
   deadline: 2027-04-07
   where: Prague, Czechia
   when: October 10-15, 2027
@@ -234,6 +255,7 @@
   full: European Conference on Object-Oriented Programming
   tags: [PL, SE]
   core: A
+  acceptance: 31% (2026, 30 of 98)
   deadline: 2027-02-11
   where: Turin, Italy
   when: June 28 to July 2, 2027
@@ -244,6 +266,7 @@
   full: ACM SIGPLAN Conference on Programming Language Design and Implementation
   tags: [PL]
   core: A*
+  acceptance: 28% (2025, 90 of 316)
   last_year: 2026-11-12
   link: https://pldi27.sigplan.org/track/pldi-2027-papers
   note: Link is last year's call.
@@ -252,6 +275,7 @@
   full: ACM SIGPLAN Symposium on Principles of Programming Languages
   tags: [PL]
   core: A*
+  acceptance: 25% (2026, 91 of 371)
   last_year: 2026-07-09
   link: https://popl27.sigplan.org/track/POPL-2027-popl-research-papers
   note: Link is last year's call.
@@ -269,6 +293,7 @@
   full: European Symposium on Programming, part of ETAPS
   tags: [PL]
   core: A
+  acceptance: 33% (2026, 31 of 94)
   last_year: 2026-05-28
   where: Karlsruhe, Germany
   when: April 2-7, 2028
@@ -279,6 +304,7 @@
   full: International Conference on Tools and Algorithms for the Construction and Analysis of Systems, part of ETAPS
   tags: [PL]
   core: A
+  acceptance: 29% (2026, 56 of 190)
   last_year: 2026-10-15
   where: Karlsruhe, Germany
   when: April 2-7, 2028
@@ -289,6 +315,7 @@
   full: International Conference on Computer-Aided Verification
   tags: [PL]
   core: A*
+  acceptance: 25% (2026, 81 of 319)
   deadline: 2027-01-20
   where: Amsterdam, Netherlands
   when: July 19-23, 2027
@@ -319,6 +346,7 @@
   full: Hawaii International Conference on System Sciences
   tags: [IS]
   core: A
+  acceptance: 47% (2026, 727 of 1,559)
   last_year: 2026-06-15
   link: https://hicss.hawaii.edu/authors/
   note: Rank is from CORE2018. Last year's deadline was 11:59 pm Hawaii time, two hours before AoE.
@@ -396,6 +424,7 @@
   full: ACM CHI Conference on Human Factors in Computing Systems
   tags: [HCI]
   core: A*
+  acceptance: 25% (2026, 1,705 of 6,730)
   last_year: 2026-09-10
   where: Cape Town, South Africa
   when: May 8-12, 2028
@@ -405,6 +434,7 @@
   full: ACM Conference on Computer-Supported Cooperative Work and Social Computing
   tags: [HCI]
   core: A
+  acceptance: 30% (2026, 194 of 637)
   deadline: rolling
   where: Philadelphia, USA
   when: October 16-20, 2027
@@ -415,6 +445,7 @@
   full: ACM Symposium on User Interface Software and Technology
   tags: [HCI]
   core: A*
+  acceptance: 21% (2026, 251 of 1,175)
   abstract: 2027-03-31
   deadline: 2027-04-07
   where: Vienna, Austria
@@ -434,6 +465,7 @@
   full: ACM Designing Interactive Systems Conference
   tags: [HCI]
   core: A
+  acceptance: 21% (2026, 248 of 1,154)
   abstract: 2027-01-11
   deadline: 2027-01-18
   where: Stockholm, Sweden
@@ -444,6 +476,7 @@
   full: ACM Conference on User Modeling, Adaptation and Personalization
   tags: [HCI, AI]
   core: A
+  acceptance: 29% (2026, 57 of 195)
   abstract: 2027-01-22
   deadline: 2027-01-29
   where: Chicago, USA
@@ -454,6 +487,7 @@
   full: IEEE Conference on Virtual Reality and 3D User Interfaces
   tags: [HCI]
   core: A*
+  acceptance: 29% (2026, 228 of 775)
   last_year: 2026-08-31
   link: https://ieeevr.org/2027/contribute/papers/
   note: Link is last year's call. Last year's abstract was required a week before the paper.
@@ -462,6 +496,7 @@
   full: IEEE International Symposium on Mixed and Augmented Reality
   tags: [HCI]
   core: A*
+  acceptance: 28% (2025, 217 of 763)
   last_year: 2026-03-16
   where: Kobe, Japan
   when: October 11-15, 2027
@@ -479,6 +514,7 @@
   full: Symposium on Usable Privacy and Security
   tags: [HCI]
   core: A
+  acceptance: 19% (2025, 30 of 157)
   last_year: 2026-02-19
   where: Denver, USA
   when: August 8-10, 2027
@@ -500,6 +536,7 @@
   full: AAAI Conference on Artificial Intelligence
   tags: [AI]
   core: A*
+  acceptance: 18% (2026)
   last_year: 2026-07-28
   link: https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/
   note: Link is last year's call.
@@ -508,6 +545,7 @@
   full: International Joint Conference on Artificial Intelligence
   tags: [AI]
   core: A*
+  acceptance: 14% (2026, 713 of 5,233)
   abstract: 2027-01-04
   deadline: 2027-01-11
   where: Kyoto, Japan
@@ -518,6 +556,7 @@
   full: International Conference on Machine Learning
   tags: [AI]
   core: A*
+  acceptance: 27% (2026, 6,552 of 24,661)
   abstract: 2027-01-14
   deadline: 2027-01-22
   where: Rio de Janeiro, Brazil
@@ -528,6 +567,7 @@
   full: Conference on Neural Information Processing Systems
   tags: [AI]
   core: A*
+  acceptance: 26% (2026, 7,899 of 30,709)
   last_year: 2026-05-06
   where: Europe
   link: https://neurips.cc/Conferences/2026/CallForPapers
@@ -537,6 +577,7 @@
   full: International Conference on Learning Representations
   tags: [AI]
   core: A*
+  acceptance: 27% (2026, 5,355 of 19,525)
   last_year: 2026-09-25
   link: https://iclr.cc/Conferences/2027/CallForPapers
   note: Link is last year's call.
@@ -545,6 +586,7 @@
   full: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
   tags: [AI, Data]
   core: A*
+  acceptance: 20% (2024, 411 of 2,046)
   where: San Jose, USA
   when: August 1-5, 2027
   link: https://kdd2027.kdd.org/research-track-call-for-papers/
@@ -554,6 +596,7 @@
   full: Annual Meeting of the Association for Computational Linguistics
   tags: [AI]
   core: A*
+  acceptance: 19% (2026, 2,296 of 12,148)
   deadline: 2027-01-04
   where: Kyoto, Japan
   when: August 17-22, 2027
@@ -564,6 +607,7 @@
   full: Conference on Empirical Methods in Natural Language Processing
   tags: [AI]
   core: A*
+  acceptance: 15% (2026, 2,704 of 17,661)
   last_year: 2026-05-25
   link: https://2026.emnlp.org/calls/main_conference_papers/
   note: Link is last year's call. Submissions go through ACL Rolling Review.
@@ -572,6 +616,7 @@
   full: Annual Conference of the Nations of the Americas Chapter of the ACL
   tags: [AI]
   core: A
+  acceptance: 22% (2025)
   last_year: 2026-10-12
   link: https://2027.naacl.org/calls/main_conference_papers/
   note: Link is last year's call. Submissions go through ACL Rolling Review. NAACL 2027 still takes commitments of reviewed papers until December 23, 2026.
@@ -580,6 +625,7 @@
   full: Conference of the European Chapter of the ACL
   tags: [AI]
   core: A
+  acceptance: 20% (2026, 445 of 2,200)
   last_year: 2026-08-03
   link: https://2027.eacl.org/calls/papers/
   note: Link is last year's call. Submissions go through ACL Rolling Review.
@@ -588,6 +634,7 @@
   full: International Conference on Autonomous Agents and Multiagent Systems
   tags: [AI]
   core: A
+  acceptance: 25% (2026, 338 of 1,359)
   last_year: 2026-10-08
   link: https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/
   note: Link is last year's call.
@@ -596,6 +643,7 @@
   full: International Conference on Principles of Knowledge Representation and Reasoning
   tags: [AI]
   core: A*
+  acceptance: 25% (2026, 66 of 266)
   abstract: 2027-04-23
   deadline: 2027-04-28
   where: Buenos Aires, Argentina
@@ -607,6 +655,7 @@
   full: International Conference on Automated Planning and Scheduling
   tags: [AI]
   core: A*
+  acceptance: 23% (2026, 90 of 397)
   abstract: 2026-12-07
   deadline: 2026-12-14
   where: Columbia, South Carolina, USA
@@ -617,6 +666,7 @@
   full: European Conference on Artificial Intelligence
   tags: [AI]
   core: A
+  acceptance: 23% (2025)
   deadline: 2027-04-14
   where: Athens, Greece
   when: October 2-7, 2027
@@ -627,6 +677,7 @@
   full: International Conference on Principles and Practice of Constraint Programming
   tags: [AI]
   core: A
+  acceptance: 45% (2026, 62 of 138)
   last_year: 2026-03-07
   link: https://cp2026.a4cp.org/cfp.html
   note: Link is last year's call.
@@ -635,6 +686,7 @@
   full: International Conference on Theory and Applications of Satisfiability Testing
   tags: [AI]
   core: A
+  acceptance: 43% (2026, 41 of 95)
   abstract: 2027-02-15
   deadline: 2027-02-22
   where: Barcelona, Spain
@@ -645,6 +697,7 @@
   full: International Conference on Automated Deduction
   tags: [AI]
   core: A
+  acceptance: 43% (2025, 37 of 87)
   abstract: 2027-02-15
   deadline: 2027-02-22
   where: Nijmegen, Netherlands
@@ -656,6 +709,7 @@
   full: International Joint Conference on Automated Reasoning
   tags: [AI]
   core: A
+  acceptance: 44% (2026, 49 of 112)
   last_year: 2026-02-15
   where: Montpellier, France
   when: July 2028
@@ -666,6 +720,7 @@
   full: Conference on Learning Theory
   tags: [AI]
   core: A*
+  acceptance: 29% (2026, 191 of 657)
   deadline: 2027-01-29
   where: Tokyo, Japan
   when: June 28 to July 2, 2027
@@ -676,6 +731,7 @@
   full: Conference on Uncertainty in Artificial Intelligence
   tags: [AI]
   core: A
+  acceptance: 31% (2026, 332 of 1,087)
   last_year: 2026-02-25
   link: https://www.auai.org/uai2026/important_dates
   note: Link is last year's call.
@@ -684,6 +740,7 @@
   full: International Conference on Artificial Intelligence and Statistics
   tags: [AI]
   core: A
+  acceptance: 28% (2026, 590 of 2,102)
   last_year: 2026-10-06
   link: https://aistats.org/aistats2027/dates.html
   note: Link is last year's call.
@@ -692,6 +749,7 @@
   full: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
   tags: [AI, Data]
   core: A
+  acceptance: 24% (2026, 280 of 1,150)
   last_year: 2026-03-12
   where: Eindhoven, Netherlands
   when: August 30 to September 3, 2027
@@ -702,6 +760,7 @@
   full: ACM Conference on Economics and Computation
   tags: [AI]
   core: A*
+  acceptance: 21% (2025, 206 of 984)
   last_year: 2026-02-09
   link: https://ec26.sigecom.org/
   note: Link is last year's call.
@@ -710,6 +769,7 @@
   full: Genetic and Evolutionary Computation Conference
   tags: [AI]
   core: A
+  acceptance: 36% (2025, 181 of 501)
   abstract: 2027-01-18
   deadline: 2027-01-25
   where: Kraków, Poland
@@ -729,6 +789,7 @@
   full: International Conference on Parallel Problem Solving from Nature
   tags: [AI]
   core: A
+  acceptance: 31% (2026, 165 of 527)
   last_year: 2026-03-28
   link: https://ppsn2026.disi.unitn.it/
   note: Held every two years. The last deadline, for PPSN 2026, comes from the general chair's call, since the site no longer shows it.
@@ -737,6 +798,7 @@
   full: Annual Conference of the International Speech Communication Association
   tags: [AI]
   core: A
+  acceptance: 45% (2026, 1,360 of 3,028)
   deadline: 2027-02-09
   where: São Paulo, Brazil
   when: August 29 to September 2, 2027
@@ -750,6 +812,7 @@
   full: IEEE/CVF Conference on Computer Vision and Pattern Recognition
   tags: [AI, Vision]
   core: A*
+  acceptance: 25% (2026, 4,089 of 16,092)
   last_year: 2026-11-16
   where: San Antonio, USA
   link: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
@@ -759,6 +822,7 @@
   full: IEEE/CVF International Conference on Computer Vision
   tags: [AI, Vision]
   core: A*
+  acceptance: 24% (2025, 2,699 of 11,239)
   last_year: 2025-03-07
   where: Hong Kong, China
   when: October 3-7, 2027
@@ -769,6 +833,7 @@
   full: European Conference on Computer Vision
   tags: [AI, Vision]
   core: A*
+  acceptance: 27% (2026, 2,834 of 10,473)
   last_year: 2026-03-05
   link: https://eccv.ecva.net/Conferences/2026/CallForPapers
   note: Held in even years. Link is the 2026 call, whose deadline was 11 pm CET.
@@ -777,6 +842,7 @@
   full: ACM International Conference on Multimedia
   tags: [AI, Vision]
   core: A*
+  acceptance: 24% (2026, 1,703 of 7,103)
   last_year: 2026-04-01
   where: Hong Kong, China
   when: November 8-12, 2027
@@ -786,6 +852,7 @@
   full: IEEE/CVF Winter Conference on Applications of Computer Vision
   tags: [AI, Vision]
   core: A
+  acceptance: 33% (2026, 832 of 2,550)
   last_year: 2026-06-26
   where: Waikoloa, Hawaii, USA
   link: https://wacv.thecvf.com/Conferences/2027/CallForPapers
@@ -795,6 +862,7 @@
   full: British Machine Vision Conference
   tags: [AI, Vision]
   core: A
+  acceptance: 28% (2026, 406 of 1,448)
   last_year: 2026-05-29
   link: https://bmvc2026.bmva.org/calls/call-for-papers/
   note: Link is last year's call.
@@ -803,6 +871,7 @@
   full: IEEE International Conference on Multimedia and Expo
   tags: [AI, Vision]
   core: A
+  acceptance: 27% (2025, 1,019 of 3,737)
   deadline: 2026-12-30
   where: Xiamen, China
   when: July 13-17, 2027
@@ -813,6 +882,7 @@
   full: International Conference on Document Analysis and Recognition
   tags: [AI, Vision]
   core: A
+  acceptance: 47% (2026, 140 of 300)
   abstract: 2027-02-26
   deadline: 2027-03-05
   where: Kuala Lumpur, Malaysia
@@ -826,6 +896,7 @@
   full: ACM SIGMOD International Conference on Management of Data
   tags: [Data]
   core: A*
+  acceptance: 33% (2026, 349 of 1,049)
   last_year: 2026-01-17
   link: https://2027.sigmod.org/calls_papers_sigmod_research.shtml
   note: Link is last year's call. Last year had four rounds, on January 17, April 17, July 17, and October 17.
@@ -834,6 +905,7 @@
   full: International Conference on Very Large Data Bases
   tags: [Data]
   core: A*
+  acceptance: 23% (2025, 370 of 1,613)
   deadline: rolling
   where: Athens, Greece
   when: August 23-27, 2027
@@ -844,6 +916,7 @@
   full: IEEE International Conference on Data Engineering
   tags: [Data]
   core: A*
+  acceptance: 22% (2026, 261 of 1,175)
   last_year: 2026-06-11
   link: https://icde2027.github.io/cf-research-papers.html
   note: Link is last year's call. Last year had two rounds, June 11 and November 11, both at 5 pm PT.
@@ -852,6 +925,7 @@
   full: ACM Symposium on Principles of Database Systems
   tags: [Data]
   core: A*
+  acceptance: 34% (2026, 41 of 121)
   abstract: 2026-12-03
   deadline: 2026-12-10
   where: Huntington Beach, California, USA
@@ -863,6 +937,7 @@
   full: International Conference on Database Theory
   tags: [Data]
   core: A
+  acceptance: 27% (2026, 20 of 73)
   last_year: 2026-03-10
   link: https://databasetheory.org/node/154
   note: Link is last year's call. Last year had two cycles, March 10 and September 10.
@@ -871,6 +946,7 @@
   full: ACM Conference on Recommender Systems
   tags: [Data, AI]
   core: A
+  acceptance: 19% (2025, 49 of 261)
   last_year: 2026-04-21
   where: Honolulu, Hawaii, USA
   when: August 23-27, 2027
@@ -880,6 +956,7 @@
   full: International AAAI Conference on Web and Social Media
   tags: [Data, HCI]
   core: A
+  acceptance: 20% (2026)
   deadline: 2027-01-15
   where: Edinburgh, UK
   link: https://www.icwsm.org/2027/submit/
@@ -889,6 +966,7 @@
   full: The ACM Web Conference
   tags: [Data]
   core: A*
+  acceptance: 20% (2026, 676 of 3,370)
   last_year: 2026-10-25
   where: Edmonton, Canada
   link: https://www2027.thewebconf.org/research-track-papers/
@@ -898,6 +976,7 @@
   full: ACM SIGIR Conference on Research and Development in Information Retrieval
   tags: [Data]
   core: A*
+  acceptance: 18% (2026, 234 of 1,271)
   abstract: 2027-01-14
   deadline: 2027-01-21
   where: San Jose, California, USA
@@ -908,6 +987,7 @@
   full: ACM International Conference on Web Search and Data Mining
   tags: [Data]
   core: A
+  acceptance: 16% (2026, 100 of 613)
   last_year: 2026-08-24
   link: https://www.wsdm-conference.org/2027/cffp.html
   note: Link is last year's call.
@@ -916,6 +996,7 @@
   full: IEEE International Conference on Data Mining
   tags: [Data]
   core: A*
+  acceptance: 14% (2025, 106 of 785)
   last_year: 2026-06-06
   link: http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm
   note: Link is last year's call.
@@ -932,6 +1013,7 @@
   full: ACM International Conference on Information and Knowledge Management
   tags: [Data]
   core: A
+  acceptance: 27% (2026, 596 of 2,249)
   last_year: 2026-05-23
   where: Sydney, Australia
   when: October 25-29, 2027
@@ -942,6 +1024,7 @@
   full: European Conference on Information Retrieval
   tags: [Data]
   core: A
+  acceptance: 23% (2026, 46 of 200)
   last_year: 2026-10-05
   link: https://www.ecir2027.co.uk/call-for-full-papers
   note: Link is last year's call.
@@ -950,6 +1033,7 @@
   full: International Semantic Web Conference
   tags: [Data]
   core: A
+  acceptance: 22% (2026, 51 of 232)
   last_year: 2026-05-07
   where: Montevideo, Uruguay
   when: October 24-28, 2027
@@ -978,6 +1062,7 @@
   full: ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
   tags: [Data]
   core: A
+  acceptance: 20% (2023, 38 of 189)
   last_year: 2026-05-29
   link: https://sigspatial2026.sigspatial.org/research-submission.html
   note: Link is last year's call. Last year's deadline moved to June 5, at 11:59 pm Pacific time.
@@ -989,6 +1074,7 @@
   full: IEEE International Conference on Robotics and Automation
   tags: [Robotics, AI]
   core: A*
+  acceptance: 38% (2025, 1,606 of 4,250)
   last_year: 2026-09-16
   link: https://2027.ieee-icra.org/announcements/call-for-papers-submission-deadline-extended/
   note: Link is last year's call. Last year's deadline was 23:59 Pacific time, after a one-day extension.
@@ -997,6 +1083,7 @@
   full: IEEE/RSJ International Conference on Intelligent Robots and Systems
   tags: [Robotics, AI]
   core: A
+  acceptance: 36% (2026, 1,585 of 4,348)
   last_year: 2026-03-02
   where: Florence, Italy
   when: September 27 to October 1, 2027
@@ -1009,6 +1096,7 @@
   full: ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques
   tags: [Graphics]
   core: A*
+  acceptance: 28% (2026, 327 of 1,177)
   last_year: 2026-01-22
   where: Anaheim, California, USA
   when: August 8-12, 2027
@@ -1019,6 +1107,7 @@
   full: ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia
   tags: [Graphics]
   core: A*
+  acceptance: 24% (2026, 322 of 1,315)
   last_year: 2026-05-12
   where: Tokyo, Japan
   when: November 30 to December 3, 2027
@@ -1031,6 +1120,7 @@
   full: ACM International Conference on Architectural Support for Programming Languages and Operating Systems
   tags: [Systems, PL]
   core: A*
+  acceptance: 15% (2026, 152 of 1,048)
   last_year: 2026-04-15
   link: https://www.asplos-conference.org/asplos2027/cfp/
   note: Link is last year's call. Last year had two cycles, April 15 and September 9.
@@ -1039,6 +1129,7 @@
   full: ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems
   tags: [Systems]
   core: A*
+  acceptance: 17% (2026, 82 of 479)
   abstract: 2027-01-04
   deadline: 2027-01-11
   where: Atlanta, USA
@@ -1050,6 +1141,7 @@
   full: ACM/IEEE International Symposium on Computer Architecture
   tags: [Systems]
   core: A*
+  acceptance: 19% (2026, 161 of 850)
   last_year: 2026-11-16
   link: https://iscaconf.org/isca2027/
   note: Link is last year's call.
@@ -1058,6 +1150,7 @@
   full: Design, Automation and Test in Europe Conference
   tags: [Systems]
   core: A
+  acceptance: 25% (2026, 325 of 1,310)
   last_year: 2026-09-20
   link: https://www.date-conference.com/call-for-papers
   note: Link is last year's call.
@@ -1066,6 +1159,7 @@
   full: ACM Multimedia Systems Conference
   tags: [Systems]
   core: A
+  acceptance: 26% (2026, 24 of 94)
   last_year: 2026-09-17
   link: https://2027.acmmmsys.org/research-track.html
   note: Link is last year's call. Last year had two rounds, September 17 and November 19.
@@ -1077,6 +1171,7 @@
   full: ACM Technical Symposium on Computer Science Education
   tags: [Education]
   core: A
+  acceptance: 32% (2026, 174 of 547)
   last_year: 2026-07-03
   link: https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1
   note: Link is last year's call.
@@ -1121,6 +1216,7 @@
   full: ACM/IEEE International Conference on Human-Robot Interaction
   tags: [HCI, Health, Robotics]
   core: A*
+  acceptance: 24% (2026, 128 of 537)
   last_year: 2026-09-18
   link: https://humanrobotinteraction.org/2027/full-papers/
   note: Link is last year's call.
@@ -1129,6 +1225,7 @@
   full: ACM SIGACCESS Conference on Computers and Accessibility
   tags: [HCI, Health]
   core: A
+  acceptance: 30% (2025, 83 of 279)
   last_year: 2026-04-22
   where: Tokyo, Japan
   when: October 24-27, 2027
@@ -1165,6 +1262,7 @@
 - name: MIE 2028
   full: Medical Informatics Europe
   tags: [Health]
+  acceptance: 71% (2026)
   last_year: 2026-10-20
   link: https://mie2027.efmi.org/call-for-papers
   note: Link is last year's call. Last year's deadline was extended to November 3.
@@ -1172,6 +1270,7 @@
 - name: CHIL 2027
   full: Conference on Health, Inference, and Learning
   tags: [Health, AI]
+  acceptance: 27% (2026, 39 of 145)
   deadline: 2027-02-03
   where: Chicago, USA
   when: June 28-30, 2027
@@ -1197,6 +1296,7 @@
   full: International Conference on Artificial Intelligence in Medicine
   tags: [Health, AI]
   core: B
+  acceptance: 20% (2026)
   abstract: 2027-01-31
   deadline: 2027-02-07
   where: Amsterdam, Netherlands
@@ -1228,6 +1328,7 @@
   full: International Conference on Medical Image Computing and Computer Assisted Intervention
   tags: [Health, Vision]
   core: A
+  acceptance: 25% (2026, 1,167 of 4,601)
   last_year: 2026-02-26
   where: Auckland, New Zealand
   when: September 27 to October 1, 2027
@@ -1238,8 +1339,124 @@
   full: Intelligent Systems for Molecular Biology, joint with the European Conference on Computational Biology
   tags: [Health, AI]
   core: A
+  acceptance: 16% (2026, 65 of 408)
   deadline: 2027-01-14
   where: Copenhagen, Denmark
   when: July 18-22, 2027
   link: https://www.iscb.org/ismbeccb2027/call-for-submissions/proceedings
   note: The proceedings track.
+
+- name: BIBM 2027
+  full: IEEE International Conference on Bioinformatics and Biomedicine
+  tags: [Health]
+  last_year: 2026-07-05
+  link: https://www3.cs.stonybrook.edu/~bibm2026/callforpaper2026.html
+  note: Link is last year's call, which gave no time for the deadline. Papers are up to 8 pages in IEEE two-column format, references and appendices included. Review is double-blind.
+
+- name: ACM-BCB 2027
+  full: ACM Conference on Bioinformatics, Computational Biology, and Health Informatics
+  tags: [Health]
+  abstract: 2027-03-19
+  deadline: 2027-03-26
+  where: Boston, USA
+  when: August 10-13, 2027
+  link: https://acmbcb.hosting.acm.org/research.php
+  note: Research track, published in the ACM proceedings. Papers are 8 to 10 pages including references. New papers cannot be started after the abstract deadline. The submission site is not open yet.
+
+- name: RECOMB 2028
+  full: International Conference on Research in Computational Molecular Biology
+  tags: [Health]
+  core: B
+  acceptance: 16% (2025, 55 of 339)
+  last_year: 2026-10-28
+  link: https://recomb.org/recomb2027/call_for_papers
+  note: Link is last year's call. Last year's abstracts were due October 28 and full papers November 4, and no new papers were taken after October 28.
+
+- name: PSB 2028
+  full: Pacific Symposium on Biocomputing
+  tags: [Health]
+  core: National
+  last_year: 2026-08-03
+  link: https://psb.stanford.edu/callfor/papers
+  note: Link is last year's call. Last year's deadline was 11:59 pm PT, with no extensions. Each paper is submitted to one of that year's sessions, and the sessions change every year.
+
+- name: WABI 2027
+  full: Conference on Algorithms in Bioinformatics, formerly the Workshop on Algorithms in Bioinformatics
+  tags: [Health]
+  core: C
+  last_year: 2026-05-14
+  where: Tokyo, Japan
+  when: August or September 2027
+  link: https://algo-conference.org/2026/wabi/
+  note: Link is last year's call. Last year's abstracts were due May 11 and papers May 14, extended to May 14 and May 21. Proceedings appear in LIPIcs.
+
+- name: APBC 2027
+  full: Asia Pacific Bioinformatics Conference
+  tags: [Health]
+  core: B
+  last_year: 2026-06-15
+  link: https://www.apbc2026.com/submission/call-for-papers
+  note: Link is last year's call. Last year's deadline was extended twice, to July 17. APBC may not run on its own in 2027. APBJC 2027, the joint Asia-Pacific meeting in Singapore (September 28 to October 1), has a paper deadline of April 22, 2027.
+
+- name: ISBI 2028
+  full: IEEE International Symposium on Biomedical Imaging
+  tags: [Health, Vision]
+  last_year: 2026-10-26
+  where: Rome, Italy
+  when: April 5-8, 2028
+  link: https://biomedicalimaging.org/2027/papers/
+  note: Link is last year's call. Last year's deadline was 11:59 pm ET and was extended to November 2. Four-page papers.
+
+- name: MIDL 2027
+  full: Medical Imaging with Deep Learning
+  tags: [Health, Vision]
+  abstract: 2026-11-30
+  deadline: 2026-12-11
+  where: Porto, Portugal
+  when: July 14-16, 2027
+  link: https://2027.midl.io/important-dates
+  note: Only papers registered by the November 30 abstract deadline can be submitted. The deadline was extended from December 4. Review is single-blind, and papers become public on OpenReview after the deadline. Short papers have a later deadline.
+
+- name: EMBC 2027
+  full: Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+  tags: [Health]
+  deadline: 2027-01-24
+  where: Singapore
+  when: July 11-15, 2027
+  link: https://embc.embs.org/2027/papers/
+  note: Four pages plus a fifth for acknowledgments and references, with at most 20 references. The call says deadlines will not be extended. One-page poster papers are due April 23 and do not appear in IEEE Xplore.
+
+- name: CBMS 2027
+  full: IEEE International Symposium on Computer-Based Medical Systems
+  tags: [Health]
+  core: B
+  deadline: 2027-01-20
+  where: Rome, Italy
+  when: June 23-25, 2027
+  link: https://2027.cbms-conference.org/call-for-papers
+  note: No time is posted. Regular papers up to 6 pages, short papers up to 4. In person only. The submission system is not posted yet.
+
+- name: CHASE 2027
+  full: "ACM/IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies"
+  tags: [Health]
+  deadline: 2027-01-31
+  where: Chapel Hill, USA
+  when: August 2-5, 2027
+  link: https://conferences.computer.org/chase2027/call_for_paper.html
+  note: No time is posted. Regular papers up to 12 pages and short papers up to 5, references and appendices included. Review is double-blind. Accepted papers can go in the proceedings or the Elsevier Smart Health journal. Last year's deadline was extended by three weeks.
+
+- name: PervasiveHealth 2027
+  full: EAI International Conference on Pervasive Computing Technologies for Healthcare
+  tags: [Health, HCI]
+  deadline: 2027-03-15
+  where: Cork, Ireland
+  when: October 2027
+  link: https://pervasivehealth.eai-conferences.org/2027/
+  note: No time is posted. The site gives the conference dates as both October 6-8 and October 7-9, and its call for papers page still shows 2024 text.
+
+- name: HEALTHINF 2028
+  full: International Conference on Health Informatics, part of BIOSTEC
+  tags: [Health]
+  last_year: 2026-09-29
+  link: https://healthinf.scitevents.org/CallforPapers.aspx?y=2027
+  note: Link is last year's call. Last year's regular papers had two rounds, due September 29 and October 29.

@@ -72,6 +72,7 @@ const DEADLINE_FIELDS = [
   'full',
   'tags',
   'core',
+  'acceptance',
   'abstract',
   'deadline',
   'last_year',
@@ -87,6 +88,7 @@ const deadline = z
     full: z.string().optional(),
     tags: z.union([z.string(), z.array(z.string())]).optional(),
     core: z.string().optional(),
+    acceptance: z.string().optional(),
     abstract: dateField.optional(),
     deadline: dateField.optional(),
     last_year: dateField.optional(),
@@ -139,6 +141,11 @@ const deadline = z
       fail('core', `core rank "${entry.core}" is not one of ${CORE_RANKS.join(', ')}.`);
     }
 
+    // A rate first, then anything else in brackets: "22% (2026, 210 of 950)".
+    if (entry.acceptance !== undefined && !/^\d{1,3}(\.\d+)?%/.test(entry.acceptance.trim())) {
+      fail('acceptance', `acceptance "${entry.acceptance}" should start with a rate, as in "22% (2026)".`);
+    }
+
     if (entry.link !== undefined && !/^https?:\/\/\S+$/.test(entry.link)) {
       fail('link', `link "${entry.link}" should be a full address starting with https://`);
     }
@@ -148,6 +155,7 @@ const deadline = z
       full: entry.full,
       tags: typeof entry.tags === 'string' ? [entry.tags] : entry.tags ?? [],
       core,
+      acceptance: entry.acceptance?.trim(),
       abstract: read('abstract'),
       deadline: read('deadline'),
       rolling,
