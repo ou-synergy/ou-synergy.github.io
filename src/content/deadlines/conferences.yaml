@@ -222,6 +222,7 @@
   full: IEEE International Conference on Web Services
   tags: [SE]
   core: A
+  acceptance: 18% (2025, 64 of 346 full papers)
   last_year: 2026-03-08
   link: https://services.conferences.computer.org/2026/icws/icws-call-for-papers/
   note: Link is last year's call. Last year's deadline was extended to March 22.
@@ -284,6 +285,7 @@
   full: ACM SIGPLAN International Conference on Functional Programming
   tags: [PL]
   core: A
+  acceptance: 33% (2025, 36 of 110)
   deadline: 2027-02-25
   where: Nijmegen, Netherlands
   when: September 26 to October 1, 2027
@@ -325,6 +327,7 @@
   full: IEEE/ACM International Symposium on Code Generation and Optimization
   tags: [PL]
   core: A
+  acceptance: 28% (2026, 56 of 199 across two rounds)
   last_year: 2026-06-11
   link: https://2027.cgo.org/track/cgo-2027-papers
   note: Link is last year's call. Last year had two rounds, June 11 and September 10.
@@ -355,6 +358,7 @@
   full: European Conference on Information Systems
   tags: [IS]
   core: A
+  acceptance: 25% (2026, 384 of 1,558, completed and in-progress papers together)
   last_year: 2026-10-30
   where: Dublin, Ireland
   when: June 2028
@@ -375,6 +379,7 @@
   full: Pacific Asia Conference on Information Systems
   tags: [IS]
   core: A
+  acceptance: 37% (2026, 251 of 683)
   deadline: 2027-03-01
   where: Auckland, New Zealand
   when: July 5-9, 2027
@@ -385,6 +390,7 @@
   full: International Conference on Design Science Research in Information Systems and Technology
   tags: [IS]
   core: A
+  acceptance: 44% (2026, 48 of 108)
   last_year: 2026-01-18
   where: Chicago, USA
   when: June 15-17, 2027
@@ -395,6 +401,7 @@
   full: International Conference on Advanced Information Systems Engineering
   tags: [IS, SE]
   core: A
+  acceptance: 14% (2026, 46 of 331)
   last_year: 2026-11-15
   link: https://caise2027seville.org/calls/papers/
   note: Link is last year's call.
@@ -403,6 +410,7 @@
   full: International Conference on Business Process Management
   tags: [IS, SE]
   core: A
+  acceptance: 25% (2026, 42 of 169)
   deadline: 2027-03-18
   where: Leuven, Belgium
   when: September 5-10, 2027
@@ -413,6 +421,7 @@
   full: International Conference on Conceptual Modeling
   tags: [IS, Data]
   core: A
+  acceptance: 19% (2026, 20 of 104)
   last_year: 2026-05-12
   link: https://er2026.org/cfp.html
   note: Link is last year's call. Last year's deadline was extended to May 19.
@@ -506,6 +515,7 @@
   full: IEEE Visualization and Visual Analytics Conference
   tags: [HCI]
   core: A
+  acceptance: 24% (2025, 131 of 537)
   last_year: 2026-03-31
   link: https://ieeevis.org/year/2026/info/call-participation/call-for-participation
   note: Link is last year's call. Full papers appear in IEEE TVCG.
@@ -1005,6 +1015,7 @@
   full: SIAM International Conference on Data Mining
   tags: [Data]
   core: A
+  acceptance: 27% (2025, 61 of 228)
   last_year: 2026-04-17
   link: https://www.siam.org/conferences-events/siam-conferences/sdm27/
   note: The call is not out. SDM now meets in November, and SDM26 papers were due April 17.
@@ -1052,6 +1063,7 @@
   full: ACM Conference on Hypertext and Social Media
   tags: [Data, HCI]
   core: A
+  acceptance: 33% (2025)
   last_year: 2026-03-27
   where: Limassol, Cyprus
   when: September 13-17, 2027
@@ -1190,6 +1202,7 @@
   full: International Conference on Artificial Intelligence in Education
   tags: [Education, AI]
   core: A
+  acceptance: 12% (2026, 143 of 1,241)
   abstract: 2027-01-22
   deadline: 2027-02-01
   where: Adelaide, Australia
@@ -1253,6 +1266,7 @@
 - name: MEDINFO 2027
   full: World Congress on Medical and Health Informatics
   tags: [Health]
+  acceptance: 27% (2025, 277 full papers from 1,039 submissions of all types)
   deadline: 2027-01-31
   where: Dubai, United Arab Emirates
   when: August 29 to September 2, 2027
@@ -1384,6 +1398,7 @@
   full: Conference on Algorithms in Bioinformatics, formerly the Workshop on Algorithms in Bioinformatics
   tags: [Health]
   core: C
+  acceptance: 46% (2026, 31 of 68)
   last_year: 2026-05-14
   where: Tokyo, Japan
   when: August or September 2027
@@ -1448,6 +1463,7 @@
 - name: PervasiveHealth 2027
   full: EAI International Conference on Pervasive Computing Technologies for Healthcare
   tags: [Health, HCI]
+  acceptance: 31% (2025, 43 full papers from 140 submissions of all types)
   deadline: 2027-03-15
   where: Cork, Ireland
   when: October 2027
@@ -1457,6 +1473,7 @@
 - name: HEALTHINF 2028
   full: International Conference on Health Informatics, part of BIOSTEC
   tags: [Health]
+  acceptance: 25% (2026, for all five BIOSTEC conferences together)
   last_year: 2026-09-29
   link: https://healthinf.scitevents.org/CallforPapers.aspx?y=2027
   note: Link is last year's call. Last year's regular papers had two rounds, due September 29 and October 29.
