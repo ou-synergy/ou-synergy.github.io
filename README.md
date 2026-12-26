@@ -74,6 +74,7 @@ title: "The title of the paper"
 authors: ["lovelace", "mitchell"]   # person slugs, in author order
 venue: "OSDI 2026"
 year: 2026
+date: 2026-07-13                     # optional; puts newer papers first within a year
 areas: ["systems-infrastructure"]   # one or more area slugs
 pdf_url: "/papers/<slug>.pdf"        # optional; file goes in public/papers/
 code_url: "https://github.com/..."   # optional
@@ -82,6 +83,9 @@ is_featured: false
 is_workshop: false
 ---
 ```
+
+For `date`, use the first day of the conference, the day a journal article went online, or
+the day a preprint was posted.
 
 Each name in `authors` is matched to a person by slug. If the slug has a profile, the name
 links to it; co-authors outside the lab can be listed as slugs and will render as plain

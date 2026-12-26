@@ -4,7 +4,10 @@ type Person = CollectionEntry<'people'>;
 type Paper = CollectionEntry<'papers'>;
 type Area = CollectionEntry<'areas'>;
 
-const byYearDesc = (a: Paper, b: Paper) => b.data.year - a.data.year;
+// Newest year first, then newest date. Papers with no date follow the dated ones.
+const byYearDesc = (a: Paper, b: Paper) =>
+  b.data.year - a.data.year ||
+  (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0);
 
 /** All papers, newest first. */
 export async function allPapers(): Promise<Paper[]> {

@@ -33,6 +33,7 @@ const papers = defineCollection({
     venue: z.string(), // "ICSE 2024" — acronym + year
     venue_full: z.string().optional(), // "International Conference on Software Engineering"
     year: z.number(),
+    date: z.coerce.date().optional(), // 2026-12-23, puts newer papers first within a year
     areas: z.array(z.string()), // ["consensus-coordination"] — area slugs
     pdf_url: z.string().optional(),
     doi_url: z.string().optional(), // full https://doi.org/... link

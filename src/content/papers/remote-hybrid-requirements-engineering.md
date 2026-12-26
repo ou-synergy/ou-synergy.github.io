@@ -4,5 +4,6 @@ authors: ["zane", "D. Ly", "L. Nagel", "N. N. Arony", "D. Damian"]
 venue: "RE 2024"
 venue_full: "IEEE International Requirements Engineering Conference"
 year: 2024
+date: 2024-06-24
 areas: ["requirements-engineering"]
 ---
