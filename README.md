@@ -147,6 +147,13 @@ guide at the top of the file lists every option.
 numbers. Write the rate first, then the year and counts in brackets, as in
 `acceptance: 22% (2026, 210 of 950)`. The build stops if it does not start with a rate.
 
+`h5_index` is the venue's Google Scholar h5-index, as in `h5_index: 98`. When a
+conference's papers appear in a journal, give the journal's number and name it in brackets,
+as in `h5_index: 114 (ACM TOG)`. `csrankings` is the area that
+[CSRankings](https://csrankings.org) counts the venue in, as in
+`csrankings: Software engineering`; add `(next tier)` for venues CSRankings lists but leaves
+out of its default ranking, and leave the field out for venues it does not list.
+
 The page is for lab members and needs a password; see
 [Password for the deadlines page](#password-for-the-deadlines-page).
 

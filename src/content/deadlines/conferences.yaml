@@ -17,6 +17,12 @@
 #   acceptance Acceptance rate of the main research track in the latest year
 #              with published numbers, then the year and counts in brackets:
 #              22% (2026, 210 of 950). It must start with the rate.
+#   h5_index   Google Scholar h5-index. When the papers appear in a journal,
+#              give the journal's number and name it in brackets:
+#              114 (ACM TOG). It must start with the number.
+#   csrankings The csrankings.org area that counts the venue, e.g. Software
+#              engineering. Add "(next tier)" for venues CSRankings lists but
+#              leaves out of its default ranking. Leave it out otherwise.
 #   abstract   Abstract or registration deadline, if the venue has one.
 #   deadline   Full paper deadline. Leave it out while the date is unknown.
 #              Write "deadline: rolling" for venues that take papers any time.
@@ -45,6 +51,11 @@
 # 2020 CORE dropped the information systems conferences and Hypertext as not
 # primarily computing, so those carry their CORE2018 rank and say so in their
 # note.
+# h5-index values were copied in December 2026 from the Google Scholar
+# Metrics top 20 lists (scholar.google.com/citations?view_op=top_venues),
+# which cover papers published 2020 to 2024. Venues outside their field's top
+# 20 have no value yet; look them up by hand with Scholar's venue search.
+# CSRankings areas are from the csrankings.org venue list in December 2026.
 
 
 # Software engineering
@@ -54,6 +65,8 @@
   tags: [SE]
   core: A*
   acceptance: 22% (2026, 321 of 1,469)
+  h5_index: 98
+  csrankings: Software engineering
   abstract: 2027-06-24
   deadline: 2027-07-01
   where: Waikoloa, Hawaii, USA
@@ -66,6 +79,8 @@
   tags: [SE]
   core: A*
   acceptance: 26% (2026, 211 of 799)
+  h5_index: 69
+  csrankings: Software engineering
   last_year: 2026-10-02
   where: Milan, Italy
   link: https://www.esec-fse.org/upcoming_events
@@ -75,6 +90,8 @@
   tags: [SE]
   core: A*
   acceptance: 21% (2025, 247 of 1,190)
+  h5_index: 57
+  csrankings: Software engineering (next tier)
   abstract: 2027-03-04
   deadline: 2027-03-10
   where: El Paso, Texas, USA
@@ -97,6 +114,7 @@
   tags: [SE]
   core: A
   acceptance: 29% (2025, 47 of 161)
+  h5_index: 44
   last_year: 2026-10-23
   link: https://2027.msrconf.org/track/msr-2027-technical-papers
   note: Link is last year's call.
@@ -128,6 +146,7 @@
   tags: [SE]
   core: A
   acceptance: 24% (2025, 45 of 188)
+  h5_index: 35
   abstract: 2027-02-19
   deadline: 2027-02-26
   where: Toronto, Canada
@@ -139,6 +158,8 @@
   tags: [SE]
   core: A
   acceptance: 24% (2026, 210 of 888)
+  h5_index: 50
+  csrankings: Software engineering (next tier)
   abstract: 2027-01-08
   deadline: 2027-01-11
   where: Singapore
@@ -170,6 +191,7 @@
   tags: [SE]
   core: A
   acceptance: 18% (2026, 47 of 265)
+  h5_index: 38
   last_year: 2026-09-25
   link: https://conf.researchr.org/track/saner-2027/saner-2027-papers
   note: Link is last year's call.
@@ -248,6 +270,8 @@
   tags: [PL, SE]
   core: A
   acceptance: 39% (2024, 148 of 384)
+  h5_index: 51 (PACMPL)
+  csrankings: Programming languages (next tier)
   deadline: 2027-04-07
   where: Prague, Czechia
   when: October 10-15, 2027
@@ -270,6 +294,8 @@
   tags: [PL]
   core: A*
   acceptance: 28% (2025, 90 of 316)
+  h5_index: 51
+  csrankings: Programming languages
   last_year: 2026-11-12
   link: https://pldi27.sigplan.org/track/pldi-2027-papers
   note: Link is last year's call.
@@ -279,6 +305,8 @@
   tags: [PL]
   core: A*
   acceptance: 25% (2026, 91 of 371)
+  h5_index: 51 (PACMPL)
+  csrankings: Programming languages
   last_year: 2026-07-09
   link: https://popl27.sigplan.org/track/POPL-2027-popl-research-papers
   note: Link is last year's call.
@@ -288,6 +316,8 @@
   tags: [PL]
   core: A
   acceptance: 33% (2025, 36 of 110)
+  h5_index: 51 (PACMPL)
+  csrankings: Programming languages (next tier)
   deadline: 2027-02-25
   where: Nijmegen, Netherlands
   when: September 26 to October 1, 2027
@@ -309,6 +339,7 @@
   tags: [PL]
   core: A
   acceptance: 29% (2026, 56 of 190)
+  h5_index: 35
   last_year: 2026-10-15
   where: Karlsruhe, Germany
   when: April 2-7, 2028
@@ -320,6 +351,8 @@
   tags: [PL]
   core: A*
   acceptance: 25% (2026, 81 of 319)
+  h5_index: 44
+  csrankings: Logic & verification
   deadline: 2027-01-20
   where: Amsterdam, Netherlands
   when: July 19-23, 2027
@@ -438,6 +471,8 @@
   tags: [HCI]
   core: A*
   acceptance: 25% (2026, 1,705 of 6,730)
+  h5_index: 139
+  csrankings: Human-computer interaction
   last_year: 2026-09-10
   where: Cape Town, South Africa
   when: May 8-12, 2028
@@ -448,6 +483,7 @@
   tags: [HCI]
   core: A
   acceptance: 30% (2026, 194 of 637)
+  h5_index: 88 (PACMHCI)
   deadline: rolling
   where: Philadelphia, USA
   when: October 16-20, 2027
@@ -459,6 +495,8 @@
   tags: [HCI]
   core: A*
   acceptance: 21% (2026, 251 of 1,175)
+  h5_index: 53
+  csrankings: Human-computer interaction
   abstract: 2027-03-31
   deadline: 2027-04-07
   where: Vienna, Austria
@@ -470,6 +508,7 @@
   full: ACM Conference on Intelligent User Interfaces
   tags: [HCI, AI]
   core: A
+  h5_index: 50
   last_year: 2026-08-20
   link: https://iui.acm.org/2027/call-for-papers/
   note: Link is last year's call.
@@ -479,6 +518,7 @@
   tags: [HCI]
   core: A
   acceptance: 21% (2026, 248 of 1,154)
+  h5_index: 54
   abstract: 2027-01-11
   deadline: 2027-01-18
   where: Stockholm, Sweden
@@ -501,6 +541,8 @@
   tags: [HCI]
   core: A*
   acceptance: 29% (2026, 228 of 775)
+  h5_index: 52
+  csrankings: Visualization
   last_year: 2026-08-31
   link: https://ieeevr.org/2027/contribute/papers/
   note: Link is last year's call. Last year's abstract was required a week before the paper.
@@ -522,6 +564,8 @@
   tags: [HCI]
   core: A
   acceptance: 24% (2025, 131 of 537)
+  h5_index: 94 (IEEE TVCG)
+  csrankings: Visualization
   abstract: 2027-03-21
   deadline: 2027-03-31
   where: Chicago, Illinois, USA
@@ -557,6 +601,8 @@
   tags: [AI]
   core: A*
   acceptance: 18% (2026)
+  h5_index: 232
+  csrankings: Artificial intelligence
   last_year: 2026-07-28
   link: https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/
   note: Link is last year's call.
@@ -566,6 +612,8 @@
   tags: [AI]
   core: A*
   acceptance: 14% (2026, 713 of 5,233)
+  h5_index: 136
+  csrankings: Artificial intelligence
   abstract: 2027-01-04
   deadline: 2027-01-11
   where: Kyoto, Japan
@@ -577,6 +625,8 @@
   tags: [AI]
   core: A*
   acceptance: 27% (2026, 6,552 of 24,661)
+  h5_index: 272
+  csrankings: Machine learning
   abstract: 2027-01-14
   deadline: 2027-01-22
   where: Rio de Janeiro, Brazil
@@ -588,6 +638,8 @@
   tags: [AI]
   core: A*
   acceptance: 26% (2026, 7,899 of 30,709)
+  h5_index: 371
+  csrankings: Machine learning
   last_year: 2026-05-06
   where: Europe
   link: https://neurips.cc/Conferences/2026/CallForPapers
@@ -598,6 +650,8 @@
   tags: [AI]
   core: A*
   acceptance: 27% (2026, 5,355 of 19,525)
+  h5_index: 362
+  csrankings: Machine learning
   last_year: 2026-09-25
   link: https://iclr.cc/Conferences/2027/CallForPapers
   note: Link is last year's call.
@@ -607,6 +661,8 @@
   tags: [AI, Data]
   core: A*
   acceptance: 20% (2024, 411 of 2,046)
+  h5_index: 124
+  csrankings: Machine learning (next tier)
   abstract: 2027-01-18
   deadline: 2027-01-25
   where: San Jose, USA
@@ -619,6 +675,8 @@
   tags: [AI]
   core: A*
   acceptance: 19% (2026, 2,296 of 12,148)
+  h5_index: 236
+  csrankings: Natural language processing
   deadline: 2027-01-04
   where: Kyoto, Japan
   when: August 17-22, 2027
@@ -630,6 +688,8 @@
   tags: [AI]
   core: A*
   acceptance: 15% (2026, 2,704 of 17,661)
+  h5_index: 218
+  csrankings: Natural language processing
   deadline: 2027-04-05
   where: Riviera Maya, Mexico
   when: November 2-7, 2027
@@ -641,6 +701,8 @@
   tags: [AI]
   core: A
   acceptance: 22% (2025)
+  h5_index: 126
+  csrankings: Natural language processing
   last_year: 2026-10-12
   link: https://2027.naacl.org/calls/main_conference_papers/
   note: Link is last year's call. Submissions go through ACL Rolling Review. NAACL 2027 still takes commitments of reviewed papers until December 23, 2026.
@@ -650,6 +712,7 @@
   tags: [AI]
   core: A
   acceptance: 20% (2026, 445 of 2,200)
+  h5_index: 77
   last_year: 2026-08-03
   link: https://2027.eacl.org/calls/papers/
   note: Link is last year's call. Submissions go through ACL Rolling Review.
@@ -723,6 +786,7 @@
   tags: [AI]
   core: A
   acceptance: 43% (2025, 37 of 87)
+  h5_index: 24
   abstract: 2027-02-15
   deadline: 2027-02-22
   where: Nijmegen, Netherlands
@@ -768,6 +832,7 @@
   tags: [AI]
   core: A
   acceptance: 28% (2026, 590 of 2,102)
+  h5_index: 101
   last_year: 2026-10-06
   link: https://aistats.org/aistats2027/dates.html
   note: Link is last year's call.
@@ -777,6 +842,7 @@
   tags: [AI, Data]
   core: A
   acceptance: 24% (2026, 280 of 1,150)
+  h5_index: 41
   abstract: 2027-03-05
   deadline: 2027-03-12
   where: Eindhoven, Netherlands
@@ -789,6 +855,8 @@
   tags: [AI]
   core: A*
   acceptance: 21% (2025, 206 of 984)
+  h5_index: 54
+  csrankings: Economics & computation
   deadline: 2027-02-04
   where: Chicago, Illinois, USA
   when: July 12-16, 2027
@@ -800,6 +868,7 @@
   tags: [AI]
   core: A
   acceptance: 36% (2025, 181 of 501)
+  h5_index: 49
   abstract: 2027-01-18
   deadline: 2027-01-25
   where: Kraków, Poland
@@ -820,6 +889,7 @@
   tags: [AI]
   core: A
   acceptance: 31% (2026, 165 of 527)
+  h5_index: 22
   last_year: 2026-03-28
   link: https://ppsn2026.disi.unitn.it/
   note: Held every two years. The last deadline, for PPSN 2026, comes from the general chair's call, since the site no longer shows it.
@@ -829,6 +899,7 @@
   tags: [AI]
   core: A
   acceptance: 45% (2026, 1,360 of 3,028)
+  h5_index: 112
   deadline: 2027-02-09
   where: São Paulo, Brazil
   when: August 29 to September 2, 2027
@@ -843,6 +914,8 @@
   tags: [AI, Vision]
   core: A*
   acceptance: 25% (2026, 4,089 of 16,092)
+  h5_index: 450
+  csrankings: Computer vision
   last_year: 2026-11-16
   where: San Antonio, USA
   link: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
@@ -853,6 +926,8 @@
   tags: [AI, Vision]
   core: A*
   acceptance: 24% (2025, 2,699 of 11,239)
+  h5_index: 256
+  csrankings: Computer vision
   abstract: 2027-03-04
   deadline: 2027-03-11
   where: Hong Kong, China
@@ -865,6 +940,8 @@
   tags: [AI, Vision]
   core: A*
   acceptance: 27% (2026, 2,834 of 10,473)
+  h5_index: 262
+  csrankings: Computer vision
   last_year: 2026-03-05
   link: https://eccv.ecva.net/Conferences/2026/CallForPapers
   note: Held in even years. Link is the 2026 call, whose deadline was 11 pm CET.
@@ -874,6 +951,7 @@
   tags: [AI, Vision]
   core: A*
   acceptance: 24% (2026, 1,703 of 7,103)
+  h5_index: 119
   last_year: 2026-04-01
   where: Hong Kong, China
   when: November 8-12, 2027
@@ -884,6 +962,7 @@
   tags: [AI, Vision]
   core: A
   acceptance: 33% (2026, 832 of 2,550)
+  h5_index: 131
   last_year: 2026-06-26
   where: Waikoloa, Hawaii, USA
   link: https://wacv.thecvf.com/Conferences/2027/CallForPapers
@@ -894,6 +973,7 @@
   tags: [AI, Vision]
   core: A
   acceptance: 28% (2026, 406 of 1,448)
+  h5_index: 57
   last_year: 2026-05-29
   where: Bath, UK
   when: September 13-16, 2027
@@ -905,6 +985,7 @@
   tags: [AI, Vision]
   core: A
   acceptance: 27% (2025, 1,019 of 3,737)
+  h5_index: 50
   deadline: 2027-01-10
   where: Xiamen, China
   when: July 13-17, 2027
@@ -930,6 +1011,8 @@
   tags: [Data]
   core: A*
   acceptance: 33% (2026, 349 of 1,049)
+  h5_index: 74
+  csrankings: Databases
   abstract: 2027-01-10
   deadline: 2027-01-17
   where: Seoul, South Korea
@@ -942,6 +1025,8 @@
   tags: [Data]
   core: A*
   acceptance: 23% (2025, 370 of 1,613)
+  h5_index: 90
+  csrankings: Databases
   deadline: rolling
   where: Athens, Greece
   when: August 23-27, 2027
@@ -953,6 +1038,8 @@
   tags: [Data]
   core: A*
   acceptance: 22% (2026, 261 of 1,175)
+  h5_index: 82
+  csrankings: Databases (next tier)
   last_year: 2026-06-11
   link: https://icde2027.github.io/cf-research-papers.html
   note: Link is last year's call. Last year had two rounds, June 11 and November 11, both at 5 pm PT.
@@ -962,6 +1049,7 @@
   tags: [Data]
   core: A*
   acceptance: 34% (2026, 41 of 121)
+  csrankings: Databases (next tier)
   abstract: 2027-05-26
   deadline: 2027-06-02
   where: Seoul, South Korea
@@ -983,6 +1071,7 @@
   tags: [Data, AI]
   core: A
   acceptance: 19% (2025, 49 of 261)
+  h5_index: 57
   abstract: 2027-04-01
   deadline: 2027-04-08
   where: Honolulu, Hawaii, USA
@@ -995,6 +1084,7 @@
   tags: [Data, HCI]
   core: A
   acceptance: 20% (2026)
+  h5_index: 59
   deadline: 2027-01-15
   where: Edinburgh, UK
   link: https://www.icwsm.org/2027/submit/
@@ -1005,6 +1095,8 @@
   tags: [Data]
   core: A*
   acceptance: 20% (2026, 676 of 3,370)
+  h5_index: 120
+  csrankings: The Web & information retrieval
   last_year: 2026-10-25
   where: Edmonton, Canada
   link: https://www2027.thewebconf.org/research-track-papers/
@@ -1015,6 +1107,8 @@
   tags: [Data]
   core: A*
   acceptance: 18% (2026, 234 of 1,271)
+  h5_index: 123
+  csrankings: The Web & information retrieval
   abstract: 2027-01-14
   deadline: 2027-01-21
   where: San Jose, California, USA
@@ -1026,6 +1120,7 @@
   tags: [Data]
   core: A
   acceptance: 16% (2026, 100 of 613)
+  h5_index: 86
   last_year: 2026-08-24
   link: https://www.wsdm-conference.org/2027/cffp.html
   note: Link is last year's call.
@@ -1035,6 +1130,7 @@
   tags: [Data]
   core: A*
   acceptance: 14% (2025, 106 of 785)
+  h5_index: 49
   last_year: 2026-06-06
   link: http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm
   note: Link is last year's call.
@@ -1044,6 +1140,7 @@
   tags: [Data]
   core: A
   acceptance: 27% (2025, 61 of 228)
+  h5_index: 36
   last_year: 2026-04-17
   link: https://www.siam.org/conferences-events/siam-conferences/sdm27/
   note: The call is not out. SDM now meets in November, and SDM26 papers were due April 17.
@@ -1053,6 +1150,7 @@
   tags: [Data]
   core: A
   acceptance: 27% (2026, 596 of 2,249)
+  h5_index: 96
   last_year: 2026-05-23
   where: Sydney, Australia
   when: November 1-5, 2027
@@ -1115,6 +1213,8 @@
   tags: [Robotics, AI]
   core: A*
   acceptance: 38% (2025, 1,606 of 4,250)
+  h5_index: 129
+  csrankings: Robotics
   last_year: 2026-09-16
   link: https://2027.ieee-icra.org/announcements/call-for-papers-submission-deadline-extended/
   note: Link is last year's call. Last year's deadline was 23:59 Pacific time, after a one-day extension.
@@ -1124,6 +1224,8 @@
   tags: [Robotics, AI]
   core: A
   acceptance: 36% (2026, 1,585 of 4,348)
+  h5_index: 92
+  csrankings: Robotics
   last_year: 2026-03-02
   where: Florence, Italy
   when: September 27 to October 1, 2027
@@ -1137,6 +1239,8 @@
   tags: [Graphics]
   core: A*
   acceptance: 28% (2026, 327 of 1,177)
+  h5_index: 114 (ACM TOG)
+  csrankings: Computer graphics
   abstract: 2027-01-21 22:00 UTC
   deadline: 2027-01-28 22:00 UTC
   where: Anaheim, California, USA
@@ -1149,6 +1253,8 @@
   tags: [Graphics]
   core: A*
   acceptance: 24% (2026, 322 of 1,315)
+  h5_index: 114 (ACM TOG)
+  csrankings: Computer graphics
   last_year: 2026-05-12
   where: Tokyo, Japan
   when: November 30 to December 3, 2027
@@ -1162,6 +1268,8 @@
   tags: [Systems, PL]
   core: A*
   acceptance: 15% (2026, 152 of 1,048)
+  h5_index: 77
+  csrankings: Computer architecture
   last_year: 2026-04-15
   link: https://www.asplos-conference.org/asplos2027/cfp/
   note: Link is last year's call. Last year had two cycles, April 15 and September 9.
@@ -1171,6 +1279,7 @@
   tags: [Systems]
   core: A*
   acceptance: 17% (2026, 82 of 479)
+  csrankings: Measurement & perf. analysis
   abstract: 2027-01-04
   deadline: 2027-01-11
   where: Atlanta, USA
@@ -1183,6 +1292,8 @@
   tags: [Systems]
   core: A*
   acceptance: 19% (2026, 161 of 850)
+  h5_index: 64
+  csrankings: Computer architecture
   last_year: 2026-11-16
   link: https://iscaconf.org/isca2027/
   note: Link is last year's call.
@@ -1192,6 +1303,7 @@
   tags: [Systems]
   core: A
   acceptance: 25% (2026, 325 of 1,310)
+  h5_index: 46
   last_year: 2026-09-20
   link: https://www.date-conference.com/call-for-papers
   note: Link is last year's call.
@@ -1201,6 +1313,7 @@
   tags: [Systems]
   core: A
   acceptance: 26% (2026, 24 of 94)
+  h5_index: 27
   last_year: 2026-09-17
   link: https://2027.acmmmsys.org/research-track.html
   note: Link is last year's call. Last year had two rounds, September 17 and November 19.
@@ -1213,6 +1326,7 @@
   tags: [Education]
   core: A
   acceptance: 32% (2026, 174 of 547)
+  csrankings: Computer science education
   last_year: 2026-07-03
   link: https://2027.sigcse-ts.acm.org/track/sigcse-ts-2027-Papers-1
   note: Link is last year's call.
@@ -1259,6 +1373,7 @@
   tags: [HCI, Health, Robotics]
   core: A*
   acceptance: 24% (2026, 128 of 537)
+  h5_index: 52
   last_year: 2026-09-18
   link: https://humanrobotinteraction.org/2027/full-papers/
   note: Link is last year's call.
@@ -1364,6 +1479,8 @@
 - name: IMWUT 2027
   full: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
   tags: [Health, HCI]
+  h5_index: 64
+  csrankings: Human-computer interaction
   deadline: 2027-02-01
   link: https://dl.acm.org/journal/imwut/how-to-submit
   note: A journal with new-paper rounds on February 1, May 1, and November 1 each year. Papers are presented at UbiComp.
@@ -1373,6 +1490,7 @@
   tags: [Health, Vision]
   core: A
   acceptance: 25% (2026, 1,167 of 4,601)
+  h5_index: 98
   abstract: 2027-02-11 23:59 PT
   deadline: 2027-02-25 23:59 PT
   where: Auckland, New Zealand
@@ -1385,6 +1503,7 @@
   tags: [Health, AI]
   core: A
   acceptance: 16% (2026, 65 of 408)
+  csrankings: Comp. bio & bioinformatics
   deadline: 2027-01-14
   where: Copenhagen, Denmark
   when: July 18-22, 2027
@@ -1394,6 +1513,7 @@
 - name: BIBM 2027
   full: IEEE International Conference on Bioinformatics and Biomedicine
   tags: [Health]
+  h5_index: 31
   last_year: 2026-07-05
   link: https://www3.cs.stonybrook.edu/~bibm2026/callforpaper2026.html
   note: Link is last year's call, which gave no time for the deadline. Papers are up to 8 pages in IEEE two-column format, references and appendices included. Review is double-blind.
@@ -1413,6 +1533,7 @@
   tags: [Health]
   core: B
   acceptance: 16% (2025, 55 of 339)
+  csrankings: Comp. bio & bioinformatics
   last_year: 2026-10-28
   link: https://recomb.org/recomb2027/call_for_papers
   note: Link is last year's call. Last year's abstracts were due October 28 and full papers November 4, and no new papers were taken after October 28.

@@ -89,6 +89,10 @@ const filterGroups = [
       HCI, AI, computing education, and health. Times are Anywhere on Earth (UTC-12) unless marked
       otherwise. Check the conference's call for papers before you plan around a date.
       Acceptance rates are for the main research track in the latest year with published numbers.
+      The h5-index is from Google Scholar Metrics (papers published 2020 to 2024) and is shown
+      for venues in Scholar's top 20 for their field. CSRankings names the area that
+      csrankings.org counts the venue in; "next tier" venues are listed there but left out of
+      its default ranking.
     </p>
   </section>
 
@@ -156,6 +160,13 @@ const filterGroups = [
         <ul data-list={group.list}>
           {group.items.map((item) => {
             const details = [item.where, item.when].filter(Boolean).join(' · ');
+            const facts = [
+              item.acceptance && `Acceptance rate: ${item.acceptance}`,
+              item.h5_index && `h5-index: ${item.h5_index}`,
+              item.csrankings && `CSRankings: ${item.csrankings}`,
+            ]
+              .filter(Boolean)
+              .join(' · ');
             return (
               <li
                 class="undated grid gap-x-8 gap-y-1 border-t-[0.5px] border-hairline py-5 sm:grid-cols-[10rem_minmax(0,1fr)] lg:grid-cols-[11rem_minmax(0,1fr)_auto]"
@@ -175,11 +186,7 @@ const filterGroups = [
                   />
                   {item.full && <p class="mt-1 text-[16px] leading-snug text-secondary">{item.full}</p>}
                   {details && <p class="mt-1 text-[15px] leading-snug text-tertiary">{details}</p>}
-                  {item.acceptance && (
-                    <p class="mt-1 text-[15px] leading-snug text-secondary">
-                      Acceptance rate: {item.acceptance}
-                    </p>
-                  )}
+                  {facts && <p class="mt-1 text-[15px] leading-snug text-secondary">{facts}</p>}
                   {item.note && <p class="mt-1 text-[15px] leading-snug text-tertiary">{item.note}</p>}
                 </div>
                 <p class="text-[15px] leading-snug text-tertiary sm:col-start-2 lg:col-start-auto lg:text-right">

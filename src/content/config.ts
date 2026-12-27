@@ -74,6 +74,8 @@ const DEADLINE_FIELDS = [
   'tags',
   'core',
   'acceptance',
+  'h5_index',
+  'csrankings',
   'abstract',
   'deadline',
   'last_year',
@@ -90,6 +92,8 @@ const deadline = z
     tags: z.union([z.string(), z.array(z.string())]).optional(),
     core: z.string().optional(),
     acceptance: z.string().optional(),
+    h5_index: z.union([z.number(), z.string()]).optional(),
+    csrankings: z.string().optional(),
     abstract: dateField.optional(),
     deadline: dateField.optional(),
     last_year: dateField.optional(),
@@ -147,6 +151,12 @@ const deadline = z
       fail('acceptance', `acceptance "${entry.acceptance}" should start with a rate, as in "22% (2026)".`);
     }
 
+    // A number, then the journal in brackets when the papers appear in one: "114 (ACM TOG)".
+    const h5 = entry.h5_index === undefined ? undefined : String(entry.h5_index).trim();
+    if (h5 !== undefined && !/^\d+( \(.+\))?$/.test(h5)) {
+      fail('h5_index', `h5_index "${h5}" should be a number, as in "98" or "114 (ACM TOG)".`);
+    }
+
     if (entry.link !== undefined && !/^https?:\/\/\S+$/.test(entry.link)) {
       fail('link', `link "${entry.link}" should be a full address starting with https://`);
     }
@@ -157,6 +167,8 @@ const deadline = z
       tags: typeof entry.tags === 'string' ? [entry.tags] : entry.tags ?? [],
       core,
       acceptance: entry.acceptance?.trim(),
+      h5_index: h5,
+      csrankings: entry.csrankings?.trim(),
       abstract: read('abstract'),
       deadline: read('deadline'),
       rolling,

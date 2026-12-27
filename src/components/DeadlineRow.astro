@@ -14,6 +14,13 @@ export interface Props {
 
 const { item } = Astro.props;
 const details = [item.where, item.when].filter(Boolean).join(' · ');
+const facts = [
+  item.acceptance && `Acceptance rate: ${item.acceptance}`,
+  item.h5_index && `h5-index: ${item.h5_index}`,
+  item.csrankings && `CSRankings: ${item.csrankings}`,
+]
+  .filter(Boolean)
+  .join(' · ');
 const dates = [
   ...(item.abstract ? [{ kind: 'abstract', label: 'Abstract', due: item.abstract }] : []),
   { kind: 'paper', label: 'Paper', due: item.deadline },
@@ -37,11 +44,7 @@ const dates = [
     <DeadlineTitle name={item.name} link={item.link} core={item.core} tags={item.tags} />
     {item.full && <p class="mt-1 text-[16px] leading-snug text-secondary">{item.full}</p>}
     {details && <p class="mt-1 text-[15px] leading-snug text-tertiary">{details}</p>}
-    {
-      item.acceptance && (
-        <p class="mt-1 text-[15px] leading-snug text-secondary">Acceptance rate: {item.acceptance}</p>
-      )
-    }
+    {facts && <p class="mt-1 text-[15px] leading-snug text-secondary">{facts}</p>}
     {item.note && <p class="mt-1 text-[15px] leading-snug text-tertiary">{item.note}</p>}
   </div>
 
